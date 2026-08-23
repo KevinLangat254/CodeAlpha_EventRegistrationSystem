@@ -21,6 +21,7 @@ from rest_framework.authtoken.views import obtain_auth_token
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('api/', include('events.urls')),
+    path('api/', include('payments.urls')),
     path('api/auth/', include('rest_framework.urls')),  # browsable-API login/logout
     path('api/auth/token/', obtain_auth_token),  # POST username/password -> auth token
 ]
